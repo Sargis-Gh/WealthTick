@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "427466416663",
+    "project_id": "persecond-a17b4",
+    "storage_bucket": "persecond-a17b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427466416663:android:688345f213fddcf8753252",
+        "android_client_info": {
+          "package_name": "com.persecond.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "427466416663-7ighkag29oaoc890h23kmk49agag5ptk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.persecond.app",
+            "certificate_hash": "508912e00e0d64ab82be19bf62ec928ed49ca126"
+          }
+        },
+        {
+          "client_id": "427466416663-qgu02ag67s6h3uen5l9pcbjrtnk8mnsh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4XnHwX_HtomJEAC1i3Qf3s8QeKTFsZCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "427466416663-qgu02ag67s6h3uen5l9pcbjrtnk8mnsh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "427466416663-fibhj5brr367jf3odljm091eujvd923o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.persecond.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
