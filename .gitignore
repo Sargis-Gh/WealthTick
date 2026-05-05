@@ -1,0 +1,20 @@
+# Flutter/Dart
+persecond/.dart_tool/
+persecond/.flutter-plugins
+persecond/.flutter-plugins-dependencies
+persecond/.pub-cache/
+persecond/build/
+persecond/*.iml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+
+# Secrets / generated
+persecond/lib/firebase_options.dart
+persecond/android/local.properties
+persecond/android/key.properties
